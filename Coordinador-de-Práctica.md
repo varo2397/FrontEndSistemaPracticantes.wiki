@@ -1,8 +1,5 @@
 El rol de coordinador da acceso aceptar o rechazar solicitudes de estudiantes y empresas, crear y admnistrar eventos, manejar los profesores asesores y subir documentos publicos.
 
-# Estadisticas:
-TBD
-
 # Administración de Estudiantes:
 
 Esta sección describe las acciones que puede realizar el coordinador sobre los estudiantes registrados en el sistema.
